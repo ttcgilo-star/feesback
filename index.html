@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>משוב צוות המלמדים – תשפ״ז</title>
+<meta name="description" content="סיכום משוב צוות המלמדים בתלמוד תורה – תשפ״ז">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4a96'/%3E%3Crect x='7' y='17' width='4' height='8' rx='1' fill='%23fff'/%3E%3Crect x='14' y='11' width='4' height='14' rx='1' fill='%23fff'/%3E%3Crect x='21' y='7' width='4' height='18' rx='1' fill='%23f47230'/%3E%3C/svg%3E">
+
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f4f6fb;
+    --surface: #ffffff;
+    --ink: #191919;
+    --ink-2: #5f6470;
+    --grid: #e7e7e7;
+    --axis: #c2c2c2;
+    --ring: rgba(11,11,11,0.08);
+    --s1: #257de0;          /* חוזקה */
+    --s2: #f47230;          /* לשיפור */
+    --s1-soft: #e3effd;
+    --s2-soft: #fde9df;
+    --hero-a: #0f4a96;
+    --hero-b: #257de0;
+    --good: #006c10;
+    --shadow: 0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+      --s1: #338ced; --s2: #e76624; --s1-soft: #13263d; --s2-soft: #3a1f12;
+      --hero-a: #0e3d7e; --hero-b: #1b64be; --good: #53c556; --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+    --s1: #338ced; --s2: #e76624; --s1-soft: #13263d; --s2-soft: #3a1f12;
+    --hero-a: #0e3d7e; --hero-b: #1b64be; --good: #53c556; --shadow: none;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--hero-a), var(--hero-b));
+    color: #fff; border-radius: 24px; padding: 40px 36px 64px;
+    position: relative; overflow: hidden;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset-inline-start: -80px; top: -80px;
+    width: 280px; height: 280px; border-radius: 50%;
+    background: rgba(255,255,255,.08);
+  }
+  .hero .eyebrow { font-size: 14px; opacity: .85; letter-spacing: .02em; }
+  .hero h1 { margin: 6px 0 8px; font-size: clamp(28px, 4vw, 40px); line-height: 1.2; }
+  .hero p { margin: 0; max-width: 640px; opacity: .92; font-size: 17px; }
+
+  /* Stat tiles */
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: -28px; padding: 0 20px; position: relative; }
+  .tile {
+    background: var(--surface); border-radius: 18px; padding: 18px 20px;
+    box-shadow: var(--shadow); border: 1px solid var(--ring);
+  }
+  .tile .v { font-size: 36px; font-weight: 700; line-height: 1.1; }
+  .tile .v small { font-size: 16px; font-weight: 500; color: var(--ink-2); }
+  .tile .l { color: var(--ink-2); font-size: 14px; margin-top: 4px; }
+  .tile .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-inline-end: 6px; vertical-align: middle; }
+
+  /* Cards */
+  section.card {
+    background: var(--surface); border-radius: 20px; padding: 28px;
+    margin-top: 24px; box-shadow: var(--shadow); border: 1px solid var(--ring);
+  }
+  .card h2 { margin: 0 0 4px; font-size: 22px; }
+  .card .sub { color: var(--ink-2); margin: 0 0 20px; font-size: 15px; }
+  .grid2 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; }
+
+  /* Legend */
+  .legend { display: flex; gap: 18px; color: var(--ink-2); font-size: 14px; margin-bottom: 14px; flex-wrap: wrap; }
+  .legend span::before {
+    content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px;
+    margin-inline-end: 6px; vertical-align: -1px; background: var(--c);
+  }
+
+  /* Horizontal bars */
+  .bars { position: relative; }
+  .row { display: grid; grid-template-columns: 230px 1fr 48px; align-items: center; gap: 12px; padding: 7px 0; cursor: default; border-radius: 8px; }
+  .row:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+  .row .name { font-size: 15px; }
+  .track { position: relative; height: 22px;
+    background-image: repeating-linear-gradient(to left, var(--grid) 0 1px, transparent 1px 20%);
+    border-inline-start: 1px solid var(--axis);
+  }
+  .fill { position: absolute; inset-inline-start: 0; top: 3px; height: 16px;
+    background: var(--c, var(--s1)); border-radius: 0 4px 4px 0;
+    width: 0; transition: width 1.1s cubic-bezier(.2,.8,.2,1);
+  }
+  [dir="rtl"] .fill { border-radius: 4px 0 0 4px; }
+  .row .val { font-weight: 700; font-variant-numeric: tabular-nums; text-align: start; }
+  .axis { display: grid; grid-template-columns: 230px 1fr 48px; gap: 12px; color: var(--ink-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .grid2 .row, .grid2 .axis { grid-template-columns: 175px 1fr 28px; }
+  .axis .ticks { display: flex; justify-content: space-between; }
+
+  /* Tooltip */
+  .tip {
+    position: fixed; pointer-events: none; z-index: 10; opacity: 0;
+    background: var(--surface); color: var(--ink); border: 1px solid var(--ring);
+    box-shadow: 0 8px 28px rgba(0,0,0,.18); border-radius: 12px;
+    padding: 10px 12px; font-size: 13px; min-width: 180px; transition: opacity .12s;
+  }
+  .tip b { display: block; margin-bottom: 6px; font-size: 14px; }
+  .tip .dist { display: flex; gap: 3px; align-items: flex-end; height: 44px; margin-top: 6px; }
+  .tip .dist div { flex: 1; text-align: center; font-size: 11px; color: var(--ink-2); }
+  .tip .dist i { display: block; background: var(--s1); border-radius: 3px 3px 0 0; margin: 0 auto 2px; width: 70%; }
+
+  /* Donut */
+  .donut-wrap { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .donut { width: 200px; height: 200px; }
+  .donut text { fill: var(--ink); }
+  .donut .seg { transition: stroke-dasharray 1.2s ease; }
+  .donut-legend { display: grid; gap: 6px; font-size: 15px; }
+  .donut-legend div::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-end: 8px; vertical-align: -1px; background: var(--c); }
+
+  /* Insights */
+  .insights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .ins { border-radius: 16px; padding: 18px; background: var(--bg); }
+  .ins .ic { font-size: 26px; }
+  .ins h3 { margin: 6px 0 6px; font-size: 17px; }
+  .ins p { margin: 0; font-size: 14.5px; color: var(--ink); opacity: .9; }
+
+  /* Voices */
+  .voices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .voice h3 { font-size: 16px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+  .voice ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .voice li { background: var(--page); border-radius: 12px; padding: 10px 12px; font-size: 14.5px; border-inline-start: 3px solid var(--c); }
+
+  /* Actions */
+  .actions { counter-reset: a; display: grid; gap: 12px; }
+  .act { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; padding: 14px; border-radius: 14px; background: var(--page); }
+  .act::before { counter-increment: a; content: counter(a); width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-weight: 700; font-size: 20px; color: #fff; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); }
+  .act h3 { margin: 0 0 2px; font-size: 16.5px; }
+  .act p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+
+  details { margin-top: 16px; color: var(--ink-2); font-size: 14px; }
+  details table { border-collapse: collapse; margin-top: 8px; width: 100%; font-variant-numeric: tabular-nums; }
+  details td, details th { border-bottom: 1px solid var(--grid); padding: 6px 8px; text-align: start; }
+  footer { text-align: center; color: var(--ink-2); font-size: 13px; margin-top: 28px; }
+
+  @media (max-width: 860px) {
+    .tiles { grid-template-columns: repeat(2, 1fr); }
+    .grid2, .insights, .voices { grid-template-columns: 1fr; }
+    .row, .axis { grid-template-columns: 140px 1fr 40px; }
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 16px 10px 40px; }
+    .hero { padding: 28px 22px 56px; }
+    .tiles { padding: 0 8px; gap: 10px; }
+    .tile .v { font-size: 28px; }
+    section.card { padding: 20px 16px; }
+    .row, .grid2 .row { grid-template-columns: 1fr 36px; row-gap: 4px; }
+    .row .name { grid-column: 1 / -1; }
+    .axis, .grid2 .axis { grid-template-columns: 1fr 36px; }
+    .axis > div:first-child { display: none; }
+  }
+  @media print {
+    body { background: #fff; }
+    .card, .tile { box-shadow: none; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">תלמוד תורה · משוב צוות המלמדים · דצמבר 2026</div>
+    <h1>צוות חזק ומחויב, עם שתי משימות ברורות</h1>
+    <p>היחסים בצוות והאכפתיות בשיא. נקודות התורפה הן תחושת ההערכה לעבודת המורים, והמשמעת אצל התלמידים.</p>
+  </header>
+
+  <div class="tiles">
+    <div class="tile"><div class="v">8</div><div class="l">מורים מילאו את המשוב (אנונימי)</div></div>
+    <div class="tile"><div class="v">4.75<small> / 5</small></div><div class="l"><span class="dot" style="background:var(--s1)"></span>הציון הגבוה: יחסים בין המורים, אכפתיות</div></div>
+    <div class="tile"><div class="v">3.63<small> / 5</small></div><div class="l"><span class="dot" style="background:var(--s2)"></span>הציון הנמוך: "מעריכים את העבודה שלי"</div></div>
+    <div class="tile"><div class="v">5 <small>מתוך 8</small></div><div class="l">סימנו "משמעת" כתחום הדורש שיפור</div></div>
+  </div>
+
+  <section class="card">
+    <h2>איך המורים מרגישים?</h2>
+    <p class="sub">ממוצע הסכמה לכל היגד, בסולם 1–5. העבר את העכבר על שורה כדי לראות את פיזור התשובות.</p>
+    <div class="legend">
+      <span style="--c:var(--s1)">חוזקה (4 ומעלה)</span>
+      <span style="--c:var(--s2)">דורש תשומת לב (מתחת ל-4)</span>
+    </div>
+    <div class="bars" id="ratings"></div>
+    <div class="axis"><div></div><div class="ticks"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div><div></div></div>
+    <details>
+      <summary>טבלת נתונים</summary>
+      <table id="ratingsTable"><thead><tr><th>היגד</th><th>ממוצע</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody></tbody></table>
+    </details>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>מה הכי צריך לשפר?</h2>
+      <p class="sub">מספר המורים שסימנו כל תחום (אפשר היה לבחור עד 3)</p>
+      <div class="bars" id="improve"></div>
+      <div class="axis"><div></div><div class="ticks"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div><div></div></div>
+    </section>
+
+    <section class="card">
+      <h2>תרומה מעבר לתפקיד</h2>
+      <p class="sub">"השנה תרמתי לתלמוד תורה גם מעבר לתפקיד שלי"</p>
+      <div class="donut-wrap">
+        <svg class="donut" viewBox="0 0 42 42" role="img" aria-label="5 מתוך 8 תרמו הרבה, 3 תרמו קצת, אף אחד לא ענה לא">
+          <circle cx="21" cy="21" r="15.915" fill="none" stroke="var(--grid)" stroke-width="5"/>
+          <circle class="seg" id="segA" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="5" stroke-dasharray="0 100" stroke-dashoffset="25"/>
+          <circle class="seg" id="segB" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="5" stroke-dasharray="0 100" stroke-dashoffset="25"/>
+          <text x="21" y="21" text-anchor="middle" font-size="8" font-weight="700">100%</text>
+          <text x="21" y="26.2" text-anchor="middle" font-size="2.8" style="fill:var(--ink-2)">תרמו מעבר</text>
+          <text x="21" y="29.4" text-anchor="middle" font-size="2.8" style="fill:var(--ink-2)">לתפקיד</text>
+        </svg>
+        <div class="donut-legend">
+          <div style="--c:var(--s1)"><b>5</b> כן, הרבה</div>
+          <div style="--c:var(--s2)"><b>3</b> קצת</div>
+          <div style="--c:var(--grid)"><b>0</b> לא</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>תובנות מרכזיות</h2>
+    <p class="sub">מה הנתונים והתשובות הפתוחות אומרים יחד</p>
+    <div class="insights">
+      <div class="ins" style="--bg:var(--s1-soft)">
+        <div class="ic">🤝</div>
+        <h3>הצוות הוא הנכס הגדול</h3>
+        <p>יחסים (4.75), שייכות ושיתוף פעולה (4.63). המורים מציינים "הקשבה ומסירות של חברי הצוות" כדבר ששווה לשמור עליו.</p>
+      </div>
+      <div class="ins" style="--bg:var(--s2-soft)">
+        <div class="ic">💬</div>
+        <h3>פער בהערכה ובשקיפות</h3>
+        <p>מורים שנותנים הרבה (100% תרמו מעבר לתפקיד) לא מרגישים מספיק מוערכים (3.63). שניים ביקשו לשפר את התקשורת עם ההנהלה.</p>
+      </div>
+      <div class="ins" style="--bg:var(--s2-soft)">
+        <div class="ic">📏</div>
+        <h3>משמעת: הנושא מספר 1</h3>
+        <p>5 מתוך 8 סימנו משמעת, והאווירה בין התלמידים קיבלה 3.75. מנגד, יש מי שמציין את האכיפה העקבית ואת הניקוד הכיתתי כדברים שעובדים.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>קולות מהצוות</h2>
+    <p class="sub">תמצית התשובות הפתוחות, מקובצת לפי נושא (בלי שמות)</p>
+    <div class="voices">
+      <div class="voice">
+        <h3>✅ מה עובד ושווה לשמר</h3>
+        <ul>
+          <li style="--c:var(--s1)">האקלים בין המורים, ההקשבה והמסירות בצוות</li>
+          <li style="--c:var(--s1)">ניקוד כיתתי "נותן את פירותיו", וכדאי להשקיע בו</li>
+          <li style="--c:var(--s1)">אכיפה עקבית וברורה של המשמעת</li>
+          <li style="--c:var(--s1)">כוח ההרתעה של המנהל בעיני התלמידים</li>
+          <li style="--c:var(--s1)">הקניית מידות, חסידות והתקשרות</li>
+        </ul>
+      </div>
+      <div class="voice">
+        <h3>🔧 מה הכי חשוב לשפר</h3>
+        <ul>
+          <li style="--c:var(--s2)">קשר שקוף בין ההנהלה לצוות ההוראה</li>
+          <li style="--c:var(--s2)">שעות ייעודיות מחוץ לכיתה לטיפול במשמעת ובדרך ארץ</li>
+          <li style="--c:var(--s2)">השפעת ההורים על ההחלטות</li>
+          <li style="--c:var(--s2)">הרמה הלימודית והמוטיבציה ללמוד</li>
+          <li style="--c:var(--s2)">גיבוש הצוות: התוועדויות ויציאות משותפות</li>
+          <li style="--c:var(--s2)">לבוש ראוי, אולי תלבושת אחידה</li>
+        </ul>
+      </div>
+      <div class="voice">
+        <h3>💡 "אם הייתי המנהל…"</h3>
+        <ul>
+          <li style="--c:var(--ink-2)">"המנהל עושה מעל ומעבר", "בדיוק מה שאתה עושה!"</li>
+          <li style="--c:var(--ink-2)">השתלמות מוסדית עם תועלת ממשית, ותגבור ישיבות צוות</li>
+          <li style="--c:var(--ink-2)">עמידה איתנה יותר מול ההורים</li>
+          <li style="--c:var(--ink-2)">פתרון חלופי למילוי מקום של הסייעות בכיתות</li>
+          <li style="--c:var(--ink-2)">להמשיך בפתיחות התמידית מול הצוות</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>המלצות לפעולה</h2>
+    <p class="sub">צעדים קונקרטיים שנגזרים מהמשוב</p>
+    <div class="actions">
+      <div class="act"><div><h3>שגרת הערכה לצוות</h3><p>מילה טובה אישית ומוחשית על כל תרומה מעבר לתפקיד (מבצעים, מילוי מקום, טיפול במקרים), למשל בכל ישיבת צוות, כדי לסגור את הפער בין 100% תרומה ל-3.63 בהערכה.</p></div></div>
+      <div class="act"><div><h3>תוכנית משמעת אחידה</h3><p>להגדיר כללים וקונסקוונציות ברורים לכל הכיתות, להרחיב את שיטת הניקוד הכיתתי, ולשקול שעות ייעודיות לאיש מפתח בנושא משמעת.</p></div></div>
+      <div class="act"><div><h3>שקיפות ותקשורת</h3><p>עדכון קבוע לצוות על החלטות ועל הנימוקים להן, ומדיניות כתובה מול הורים כדי שהחלטות לא יוכרעו בלחץ.</p></div></div>
+      <div class="act"><div><h3>ישיבות והשתלמויות עם ערך</h3><p>ישיבות צוות תכופות וממוקדות יותר, והשתלמות מוסדית שנבחרת יחד עם המורים.</p></div></div>
+      <div class="act"><div><h3>לשמר את הצוות</h3><p>התוועדות או יציאה משותפת פעם בתקופה, כדי לשמור על הנכס החזק ביותר של המוסד.</p></div></div>
+    </div>
+  </section>
+
+  <footer>מבוסס על 8 תשובות אנונימיות לטופס המשוב · 7–8 בדצמבר 2026</footer>
+</div>
+
+<div class="tip" id="tip"></div>
+
+<script>
+  const ratings = [
+    { t: 'אכפת לי מהתלמוד תורה כולו',            d: [0,0,0,2,6] },
+    { t: 'היחסים בין המורים טובים',               d: [0,0,0,2,6] },
+    { t: 'אני מרגיש חלק מהצוות',                 d: [0,0,0,3,5] },
+    { t: 'שיתוף פעולה ועזרה הדדית בין המורים',  d: [0,0,0,3,5] },
+    { t: 'פגיעה בין תלמידים מטופלת כראוי',       d: [0,0,3,2,3] },
+    { t: 'האווירה החברתית בין התלמידים טובה',    d: [0,1,1,5,1] },
+    { t: 'מעריכים את העבודה שלי',                 d: [0,1,3,2,2] },
+  ].map(r => {
+    const n = r.d.reduce((a,b)=>a+b,0);
+    return { ...r, n, m: r.d.reduce((s,c,i)=>s+c*(i+1),0)/n };
+  });
+
+  const improve = [
+    { t: 'משמעת', v: 5 },
+    { t: 'תוכנית הלימודים', v: 2 },
+    { t: 'התקשורת עם ההנהלה', v: 2 },
+    { t: 'האקלים החברתי בין התלמידים', v: 2 },
+    { t: 'תנאים ומשאבים', v: 2 },
+    { t: 'הקשר עם ההורים', v: 1 },
+    { t: 'היחסים בצוות', v: 1 },
+    { t: 'אחר (השפעת הורים, לבוש)', v: 2 },
+  ];
+
+  const tip = document.getElementById('tip');
+  function showTip(e, html) {
+    tip.innerHTML = html; tip.style.opacity = 1;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    let x = e.clientX - w - 14, y = e.clientY - h / 2;
+    if (x < 8) x = e.clientX + 14;
+    y = Math.max(8, Math.min(y, innerHeight - h - 8));
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  const hideTip = () => tip.style.opacity = 0;
+
+  function bars(el, data, max, colorOf, fmt, tipOf) {
+    const root = document.getElementById(el);
+    data.forEach(r => {
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.innerHTML = `<div class="name">${r.t}</div><div class="track"><div class="fill" style="--c:${colorOf(r)}"></div></div><div class="val">${fmt(r)}</div>`;
+      row.addEventListener('mousemove', e => showTip(e, tipOf(r)));
+      row.addEventListener('mouseleave', hideTip);
+      root.appendChild(row);
+      requestAnimationFrame(() => setTimeout(() => {
+        row.querySelector('.fill').style.width = (r.v ?? r.m) / max * 100 + '%';
+      }, 80));
+    });
+  }
+
+  bars('ratings', ratings, 5,
+    r => r.m >= 4 ? 'var(--s1)' : 'var(--s2)',
+    r => r.m.toFixed(2),
+    r => {
+      const mx = Math.max(...r.d);
+      return `<b>${r.t}</b>ממוצע ${r.m.toFixed(2)} · ${r.n} משיבים
+        <div class="dist">${r.d.map((c,i)=>`<div><i style="height:${c/mx*30}px"></i>${i+1}<br>${c}</div>`).join('')}</div>`;
+    });
+
+  bars('improve', improve, 5,
+    r => r.t === 'משמעת' ? 'var(--s2)' : 'var(--s1)',
+    r => r.v,
+    r => `<b>${r.t}</b>${r.v} מתוך 8 מורים (${Math.round(r.v/8*100)}%)`);
+
+  const tb = document.querySelector('#ratingsTable tbody');
+  ratings.forEach(r => tb.insertAdjacentHTML('beforeend',
+    `<tr><td>${r.t}</td><td>${r.m.toFixed(2)}</td>${r.d.map(c=>`<td>${c}</td>`).join('')}</tr>`));
+
+  // Donut: 5/8 = 62.5%, 3/8 = 37.5% (2px gap)
+  setTimeout(() => {
+    document.getElementById('segA').setAttribute('stroke-dasharray', '61.5 38.5');
+    const b = document.getElementById('segB');
+    b.setAttribute('stroke-dasharray', '36.5 63.5');
+    b.setAttribute('stroke-dashoffset', 25 - 62.5);
+  }, 150);
+</script>
+</body>
+</html>
