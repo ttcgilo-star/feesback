@@ -4,9 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>משוב צוות המלמדים – תשפ״ז</title>
-<meta name="description" content="סיכום משוב צוות המלמדים בתלמוד תורה – תשפ״ז">
-<meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4a96'/%3E%3Crect x='7' y='17' width='4' height='8' rx='1' fill='%23fff'/%3E%3Crect x='14' y='11' width='4' height='14' rx='1' fill='%23fff'/%3E%3Crect x='21' y='7' width='4' height='18' rx='1' fill='%23f47230'/%3E%3C/svg%3E">
+<meta name="claude:search" content="Infographic summarizing an anonymous teacher feedback survey at a school. Shows average agreement scores per statement as horizontal bars, the areas teachers most want improved, a donut of contribution beyond their role, key insights, grouped open-ended comments and recommended actions. Hebrew, right-to-left, blue and orange report style.">
 
 <style>
   :root {
@@ -184,15 +182,15 @@
 
   <header class="hero">
     <div class="eyebrow">תלמוד תורה · משוב צוות המלמדים · דצמבר 2026</div>
-    <h1>צוות חזק ומחויב, עם שתי משימות ברורות</h1>
-    <p>היחסים בצוות והאכפתיות בשיא. נקודות התורפה הן תחושת ההערכה לעבודת המורים, והמשמעת אצל התלמידים.</p>
+    <h1>צוות מחויב ואכפתי; האתגר: עולם התלמידים</h1>
+    <p>האכפתיות והיחסים בצוות בשיא. האווירה החברתית בין התלמידים והמשמעת הם התחומים שהכי הרבה מורים מבקשים לשפר.</p>
   </header>
 
   <div class="tiles">
-    <div class="tile"><div class="v">8</div><div class="l">מורים מילאו את המשוב (אנונימי)</div></div>
-    <div class="tile"><div class="v">4.75<small> / 5</small></div><div class="l"><span class="dot" style="background:var(--s1)"></span>הציון הגבוה: יחסים בין המורים, אכפתיות</div></div>
-    <div class="tile"><div class="v">3.63<small> / 5</small></div><div class="l"><span class="dot" style="background:var(--s2)"></span>הציון הנמוך: "מעריכים את העבודה שלי"</div></div>
-    <div class="tile"><div class="v">5 <small>מתוך 8</small></div><div class="l">סימנו "משמעת" כתחום הדורש שיפור</div></div>
+    <div class="tile"><div class="v">13</div><div class="l">מורים מילאו את המשוב (אנונימי)</div></div>
+    <div class="tile"><div class="v">4.77<small> / 5</small></div><div class="l"><span class="dot" style="background:var(--s1)"></span>הציון הגבוה: אכפתיות לתלמוד תורה כולו</div></div>
+    <div class="tile"><div class="v">3.77<small> / 5</small></div><div class="l"><span class="dot" style="background:var(--s2)"></span>הציון הנמוך: האווירה החברתית בין התלמידים</div></div>
+    <div class="tile"><div class="v">6 <small>מתוך 13</small></div><div class="l">סימנו משמעת, ו-6 סימנו גם את האקלים בין התלמידים, כתחומים לשיפור</div></div>
   </div>
 
   <section class="card">
@@ -215,14 +213,14 @@
       <h2>מה הכי צריך לשפר?</h2>
       <p class="sub">מספר המורים שסימנו כל תחום (אפשר היה לבחור עד 3)</p>
       <div class="bars" id="improve"></div>
-      <div class="axis"><div></div><div class="ticks"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div><div></div></div>
+      <div class="axis"><div></div><div class="ticks"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span><span>10</span></div><div></div></div>
     </section>
 
     <section class="card">
       <h2>תרומה מעבר לתפקיד</h2>
       <p class="sub">"השנה תרמתי לתלמוד תורה גם מעבר לתפקיד שלי"</p>
       <div class="donut-wrap">
-        <svg class="donut" viewBox="0 0 42 42" role="img" aria-label="5 מתוך 8 תרמו הרבה, 3 תרמו קצת, אף אחד לא ענה לא">
+        <svg class="donut" viewBox="0 0 42 42" role="img" aria-label="8 מתוך 13 תרמו הרבה, 5 תרמו קצת, אף אחד לא ענה לא">
           <circle cx="21" cy="21" r="15.915" fill="none" stroke="var(--grid)" stroke-width="5"/>
           <circle class="seg" id="segA" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="5" stroke-dasharray="0 100" stroke-dashoffset="25"/>
           <circle class="seg" id="segB" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="5" stroke-dasharray="0 100" stroke-dashoffset="25"/>
@@ -231,8 +229,8 @@
           <text x="21" y="29.4" text-anchor="middle" font-size="2.8" style="fill:var(--ink-2)">לתפקיד</text>
         </svg>
         <div class="donut-legend">
-          <div style="--c:var(--s1)"><b>5</b> כן, הרבה</div>
-          <div style="--c:var(--s2)"><b>3</b> קצת</div>
+          <div style="--c:var(--s1)"><b>8</b> כן, הרבה</div>
+          <div style="--c:var(--s2)"><b>5</b> קצת</div>
           <div style="--c:var(--grid)"><b>0</b> לא</div>
         </div>
       </div>
@@ -246,17 +244,17 @@
       <div class="ins" style="--bg:var(--s1-soft)">
         <div class="ic">🤝</div>
         <h3>הצוות הוא הנכס הגדול</h3>
-        <p>יחסים (4.75), שייכות ושיתוף פעולה (4.63). המורים מציינים "הקשבה ומסירות של חברי הצוות" כדבר ששווה לשמור עליו.</p>
-      </div>
-      <div class="ins" style="--bg:var(--s2-soft)">
-        <div class="ic">💬</div>
-        <h3>פער בהערכה ובשקיפות</h3>
-        <p>מורים שנותנים הרבה (100% תרמו מעבר לתפקיד) לא מרגישים מספיק מוערכים (3.63). שניים ביקשו לשפר את התקשורת עם ההנהלה.</p>
+        <p>אכפתיות (4.77), יחסים (4.69) ושייכות (4.62), וכל 13 המורים תרמו מעבר לתפקיד. כמה מורים מזהירים: צריך להשקיע במורים הטובים כדי למנוע שחיקה.</p>
       </div>
       <div class="ins" style="--bg:var(--s2-soft)">
         <div class="ic">📏</div>
-        <h3>משמעת: הנושא מספר 1</h3>
-        <p>5 מתוך 8 סימנו משמעת, והאווירה בין התלמידים קיבלה 3.75. מנגד, יש מי שמציין את האכיפה העקבית ואת הניקוד הכיתתי כדברים שעובדים.</p>
+        <h3>האקלים והמשמעת: יחד בראש הרשימה</h3>
+        <p>6 מתוך 13 סימנו כל אחד מהם, והאווירה בין התלמידים קיבלה את הציון הנמוך (3.77). מבקשים פרוטוקול ענישה ברור אך גמיש, ושפה נקייה ומכובדת.</p>
+      </div>
+      <div class="ins" style="--bg:var(--s1-soft)">
+        <div class="ic">💬</div>
+        <h3>קשר עם ההנהלה: יש שיפור, יש עוד מקום</h3>
+        <p>תחושת ההערכה עלתה ל-4.00, אך 3 מורים סימנו תקשורת עם ההנהלה. מבקשים פגישות סדירות עם המנהל והיועץ, ולעיתים נימה מקרבת יותר.</p>
       </div>
     </div>
   </section>
@@ -269,31 +267,36 @@
         <h3>✅ מה עובד ושווה לשמר</h3>
         <ul>
           <li style="--c:var(--s1)">האקלים בין המורים, ההקשבה והמסירות בצוות</li>
-          <li style="--c:var(--s1)">ניקוד כיתתי "נותן את פירותיו", וכדאי להשקיע בו</li>
+          <li style="--c:var(--s1)">האקלים "במגמת עלייה מתמדת" מתחילת השנה, תחושת סדר והתקדמות</li>
           <li style="--c:var(--s1)">אכיפה עקבית וברורה של המשמעת</li>
-          <li style="--c:var(--s1)">כוח ההרתעה של המנהל בעיני התלמידים</li>
+          <li style="--c:var(--s1)">ניקוד כיתתי "נותן את פירותיו"</li>
+          <li style="--c:var(--s1)">מוטיבציה של שליחות ואחריות אצל הצוות וההנהלה</li>
           <li style="--c:var(--s1)">הקניית מידות, חסידות והתקשרות</li>
         </ul>
       </div>
       <div class="voice">
         <h3>🔧 מה הכי חשוב לשפר</h3>
         <ul>
-          <li style="--c:var(--s2)">קשר שקוף בין ההנהלה לצוות ההוראה</li>
-          <li style="--c:var(--s2)">שעות ייעודיות מחוץ לכיתה לטיפול במשמעת ובדרך ארץ</li>
+          <li style="--c:var(--s2)">פרוטוקול משמעת מסודר, עם גמישות למקרים מיוחדים</li>
+          <li style="--c:var(--s2)">איש שטח קבוע שמכיר כל תלמיד ומרכז את הקשר עם ההורים</li>
+          <li style="--c:var(--s2)">רצף ומעקב מסודר על התלמידים משנה לשנה</li>
+          <li style="--c:var(--s2)">פגישות סדירות של המורה עם המנהל והיועץ</li>
+          <li style="--c:var(--s2)">שפה נקייה ומכובדת: מבצע כלל-מוסדי</li>
+          <li style="--c:var(--s2)">היגיינה ושירותים</li>
+          <li style="--c:var(--s2)">גיבוש הצוות: התוועדויות וימי עיון</li>
           <li style="--c:var(--s2)">השפעת ההורים על ההחלטות</li>
-          <li style="--c:var(--s2)">הרמה הלימודית והמוטיבציה ללמוד</li>
-          <li style="--c:var(--s2)">גיבוש הצוות: התוועדויות ויציאות משותפות</li>
-          <li style="--c:var(--s2)">לבוש ראוי, אולי תלבושת אחידה</li>
         </ul>
       </div>
       <div class="voice">
         <h3>💡 "אם הייתי המנהל…"</h3>
         <ul>
-          <li style="--c:var(--ink-2)">"המנהל עושה מעל ומעבר", "בדיוק מה שאתה עושה!"</li>
-          <li style="--c:var(--ink-2)">השתלמות מוסדית עם תועלת ממשית, ותגבור ישיבות צוות</li>
+          <li style="--c:var(--ink-2)">"המנהל עושה מעל ומעבר", "מרגישים את המסירות והשינוי העצום"</li>
+          <li style="--c:var(--ink-2)">להשקיע במורים הטובים: בכיתה שלהם וגם באופן אישי</li>
+          <li style="--c:var(--ink-2)">פעם בתקופה לבטל חצי יום ולהפתיע את המורים בפעילות</li>
+          <li style="--c:var(--ink-2)">בניקוד: לא להוריד או להוסיף יותר מכמה עשרות נקודות בבת אחת</li>
+          <li style="--c:var(--ink-2)">לעיתים לומר דברים בנימה מקרבת וידידותית יותר</li>
+          <li style="--c:var(--ink-2)">השתלמות מוסדית עם תועלת, ותגבור ישיבות צוות</li>
           <li style="--c:var(--ink-2)">עמידה איתנה יותר מול ההורים</li>
-          <li style="--c:var(--ink-2)">פתרון חלופי למילוי מקום של הסייעות בכיתות</li>
-          <li style="--c:var(--ink-2)">להמשיך בפתיחות התמידית מול הצוות</li>
         </ul>
       </div>
     </div>
@@ -303,43 +306,44 @@
     <h2>המלצות לפעולה</h2>
     <p class="sub">צעדים קונקרטיים שנגזרים מהמשוב</p>
     <div class="actions">
-      <div class="act"><div><h3>שגרת הערכה לצוות</h3><p>מילה טובה אישית ומוחשית על כל תרומה מעבר לתפקיד (מבצעים, מילוי מקום, טיפול במקרים), למשל בכל ישיבת צוות, כדי לסגור את הפער בין 100% תרומה ל-3.63 בהערכה.</p></div></div>
-      <div class="act"><div><h3>תוכנית משמעת אחידה</h3><p>להגדיר כללים וקונסקוונציות ברורים לכל הכיתות, להרחיב את שיטת הניקוד הכיתתי, ולשקול שעות ייעודיות לאיש מפתח בנושא משמעת.</p></div></div>
-      <div class="act"><div><h3>שקיפות ותקשורת</h3><p>עדכון קבוע לצוות על החלטות ועל הנימוקים להן, ומדיניות כתובה מול הורים כדי שהחלטות לא יוכרעו בלחץ.</p></div></div>
-      <div class="act"><div><h3>ישיבות והשתלמויות עם ערך</h3><p>ישיבות צוות תכופות וממוקדות יותר, והשתלמות מוסדית שנבחרת יחד עם המורים.</p></div></div>
-      <div class="act"><div><h3>לשמר את הצוות</h3><p>התוועדות או יציאה משותפת פעם בתקופה, כדי לשמור על הנכס החזק ביותר של המוסד.</p></div></div>
+      <div class="act"><div><h3>תוכנית אקלים ומשמעת אחידה</h3><p>פרוטוקול כתוב וברור לכל הכיתות, עם מקום לשיקול דעת במקרים מיוחדים. לכייל את שיטת הניקוד (תקרה לשינוי בבת אחת), ולהשיק מבצע כלל-מוסדי של שפה נקייה ומכובדת.</p></div></div>
+      <div class="act"><div><h3>איש שטח ותיק מעקב לכל תלמיד</h3><p>לשקול תפקיד (או שעות ייעודיות) של אדם שנמצא בחיידר כל הבוקר, מרכז את הטיפול במשמעת ואת הקשר עם ההורים, ומחזיק תיק מעקב שעובר עם התלמיד משנה לשנה.</p></div></div>
+      <div class="act"><div><h3>פגישות סדירות ושקיפות</h3><p>פגישה תקופתית קבועה של כל מורה עם המנהל והיועץ על הכיתה ועל האתגרים בה, עדכון הצוות על החלטות ועל הנימוקים להן, ומדיניות כתובה מול הורים.</p></div></div>
+      <div class="act"><div><h3>הערכה ומניעת שחיקה</h3><p>מילה טובה אישית על תרומה מעבר לתפקיד, השקעה במורים המצטיינים, ותשומת לב לנימה: לשמור על קרבה גם כשדורשים.</p></div></div>
+      <div class="act"><div><h3>גיבוש הצוות ותנאים</h3><p>התוועדות, יום עיון או "חצי יום מפתיע" פעם בתקופה. ובמקביל לטפל בתנאים הפיזיים, ובראשם ההיגיינה והשירותים (4 מורים סימנו תנאים ומשאבים).</p></div></div>
     </div>
   </section>
 
-  <footer>מבוסס על 8 תשובות אנונימיות לטופס המשוב · 7–8 בדצמבר 2026</footer>
+  <footer>מבוסס על 13 תשובות אנונימיות לטופס המשוב · 7–9 בדצמבר 2026</footer>
 </div>
 
 <div class="tip" id="tip"></div>
 
 <script>
   const ratings = [
-    { t: 'אכפת לי מהתלמוד תורה כולו',            d: [0,0,0,2,6] },
-    { t: 'היחסים בין המורים טובים',               d: [0,0,0,2,6] },
-    { t: 'אני מרגיש חלק מהצוות',                 d: [0,0,0,3,5] },
-    { t: 'שיתוף פעולה ועזרה הדדית בין המורים',  d: [0,0,0,3,5] },
-    { t: 'פגיעה בין תלמידים מטופלת כראוי',       d: [0,0,3,2,3] },
-    { t: 'האווירה החברתית בין התלמידים טובה',    d: [0,1,1,5,1] },
-    { t: 'מעריכים את העבודה שלי',                 d: [0,1,3,2,2] },
+    { t: 'אכפת לי מהתלמוד תורה כולו',            d: [0,0,0,3,10] },
+    { t: 'היחסים בין המורים טובים',               d: [0,0,0,4,9] },
+    { t: 'אני מרגיש חלק מהצוות',                 d: [0,0,0,5,8] },
+    { t: 'שיתוף פעולה ועזרה הדדית בין המורים',  d: [0,0,1,5,7] },
+    { t: 'פגיעה בין תלמידים מטופלת כראוי',       d: [0,0,4,4,5] },
+    { t: 'מעריכים את העבודה שלי',                 d: [0,1,3,4,5] },
+    { t: 'האווירה החברתית בין התלמידים טובה',    d: [0,1,3,7,2] },
   ].map(r => {
     const n = r.d.reduce((a,b)=>a+b,0);
     return { ...r, n, m: r.d.reduce((s,c,i)=>s+c*(i+1),0)/n };
   });
 
   const improve = [
-    { t: 'משמעת', v: 5 },
-    { t: 'תוכנית הלימודים', v: 2 },
-    { t: 'התקשורת עם ההנהלה', v: 2 },
-    { t: 'האקלים החברתי בין התלמידים', v: 2 },
-    { t: 'תנאים ומשאבים', v: 2 },
-    { t: 'הקשר עם ההורים', v: 1 },
+    { t: 'האקלים החברתי בין התלמידים', v: 6, top: true },
+    { t: 'משמעת', v: 6, top: true },
+    { t: 'תנאים ומשאבים', v: 4 },
+    { t: 'תוכנית הלימודים', v: 3 },
+    { t: 'התקשורת עם ההנהלה', v: 3 },
+    { t: 'הקשר עם ההורים', v: 2 },
     { t: 'היחסים בצוות', v: 1 },
-    { t: 'אחר (השפעת הורים, לבוש)', v: 2 },
+    { t: 'אחר (השפעת הורים, לבוש, התוועדויות)', v: 3 },
   ];
+  const N = 13;
 
   const tip = document.getElementById('tip');
   function showTip(e, html) {
@@ -376,21 +380,21 @@
         <div class="dist">${r.d.map((c,i)=>`<div><i style="height:${c/mx*30}px"></i>${i+1}<br>${c}</div>`).join('')}</div>`;
     });
 
-  bars('improve', improve, 5,
-    r => r.t === 'משמעת' ? 'var(--s2)' : 'var(--s1)',
+  bars('improve', improve, 10,
+    r => r.top ? 'var(--s2)' : 'var(--s1)',
     r => r.v,
-    r => `<b>${r.t}</b>${r.v} מתוך 8 מורים (${Math.round(r.v/8*100)}%)`);
+    r => `<b>${r.t}</b>${r.v} מתוך ${N} מורים (${Math.round(r.v/N*100)}%)`);
 
   const tb = document.querySelector('#ratingsTable tbody');
   ratings.forEach(r => tb.insertAdjacentHTML('beforeend',
     `<tr><td>${r.t}</td><td>${r.m.toFixed(2)}</td>${r.d.map(c=>`<td>${c}</td>`).join('')}</tr>`));
 
-  // Donut: 5/8 = 62.5%, 3/8 = 37.5% (2px gap)
+  // Donut: 8/13 = 61.54%, 5/13 = 38.46% (1-unit gap)
   setTimeout(() => {
-    document.getElementById('segA').setAttribute('stroke-dasharray', '61.5 38.5');
+    document.getElementById('segA').setAttribute('stroke-dasharray', '60.54 39.46');
     const b = document.getElementById('segB');
-    b.setAttribute('stroke-dasharray', '36.5 63.5');
-    b.setAttribute('stroke-dashoffset', 25 - 62.5);
+    b.setAttribute('stroke-dasharray', '37.46 62.54');
+    b.setAttribute('stroke-dashoffset', 25 - 61.54);
   }, 150);
 </script>
 </body>
